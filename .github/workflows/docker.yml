@@ -95,7 +95,7 @@ jobs:
   merge:
     name: Merge manifest and push
     if: github.event_name != 'pull_request'
-    runs-on: ubuntu-24.04
+    runs-on: runcloud-standard-4
     needs: [build]
     steps:
       - name: Download digests

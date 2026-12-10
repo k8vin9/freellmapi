@@ -9,7 +9,7 @@ on:
 jobs:
   test:
     name: Test & build (Node ${{ matrix.node-version }})
-    runs-on: ubuntu-24.04
+    runs-on: runcloud-standard-4
     strategy:
       fail-fast: false
       matrix:
